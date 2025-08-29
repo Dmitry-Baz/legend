@@ -1,0 +1,29 @@
+{
+  "name": "game-legend",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "entry point": "index.js",
+  "test command": "",
+  "git repository": "https://github.com/Dmitry-Baz/legend.git",
+  "keywords": [
+    "game"
+  ],
+  "author": "Dmitry",
+  "license": "ISC",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "babel src -d dist",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.28.3",
+    "@babel/core": "^7.28.3",
+    "@babel/preset-env": "^7.28.3",
+    "eslint": "^8.57.1"
+  },
+  "dependencies": {
+    "core-js": "^3.45.1"
+  }
+}
